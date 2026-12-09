@@ -1,6 +1,6 @@
 # Hi 👋, I'm David Medel
 
-**Founder & Technical Lead at [Medel Platforms](https://medel.es) — Cybersecurity, AI & Automation**
+**Founder & Technical Lead at [Medel Platforms](https://medel.es) — Cybersecurity & Full Stack Developer**
 
 ![Profile views](https://komarev.com/ghpvc/?username=davidmedeel&color=blueviolet&style=flat-square)
 [![Website](https://img.shields.io/badge/Website-medel.es-0A66C2?style=flat-square&logo=google-chrome&logoColor=white)](https://medel.es)
@@ -17,9 +17,9 @@
 
 ## 🛡️ What I Focus On
 
-- **Technical Cybersecurity:** Non-intrusive security reviews and hardening for SaaS startups, AI studios, and automation agencies.
-- **AI & Automation:** Designing LLM workflows, intelligent agents, and resilient API/webhook architectures.
-- **Zero-Dependency Tooling:** Building fast, self-contained backend SDKs and developer tools in PHP 8.1+ and JavaScript/TypeScript.
+- **Software Development:** Building robust, scalable, and zero-dependency Full Stack applications and developer tools.
+- **Cybersecurity:** Technical security reviews, hardening, and protecting digital products and infrastructures.
+- **Mission:** Improving the world through my applications and technologies at **[Medel Platforms](https://medel.es)**.
 
 ---
 
@@ -31,12 +31,3 @@
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=davidmedeel&show_icons=true&theme=tokyonight&hide_border=true" alt="David Medel's GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=davidmedeel&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
-</p>
