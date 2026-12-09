@@ -11,7 +11,7 @@
 ## 🚀 Featured Projects
 
 - **[medel-analytics-sdk](https://github.com/davidmedeel/medel-analytics-sdk)** — Zero-dependency, privacy-first headless web analytics SDK for PHP 8.1+ with SQLite WAL storage, daily roll-ups, AI search attribution (ChatGPT, Perplexity, Claude), and GA4-grade funnels.
-- **[medel-translator-sdk](https://github.com/davidmedeel/medel-translator-sdk)** — Offline, dependency-free translation engine for PHP. Deterministic text and HTML translation across 9 languages (72 combinations), byte-exact markup preservation, and a local SQLite cache. No API keys, no network, no telemetry.
+- **[medel-translator-sdk](https://github.com/davidmedeel/medel-translator-sdk)** — Offline, dependency-free translation engine for PHP. Deterministic text, HTML & attribute translation across 14 languages (182 combinations), CLI tool, and local SQLite cache. No API keys, no network, no telemetry.
 
 ---
 
