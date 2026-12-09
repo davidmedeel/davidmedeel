@@ -12,6 +12,10 @@
 
 - **[medel-analytics-sdk](https://github.com/davidmedeel/medel-analytics-sdk)** — Zero-dependency, privacy-first headless web analytics SDK for PHP 8.1+ with SQLite WAL storage, daily roll-ups, AI search attribution (ChatGPT, Perplexity, Claude), and GA4-grade funnels.
 - **[medel-translator-sdk](https://github.com/davidmedeel/medel-translator-sdk)** — Offline, dependency-free translation engine for PHP. Deterministic text, HTML & attribute translation across 14 languages (182 combinations), CLI tool, and local SQLite cache. No API keys, no network, no telemetry.
+- **[medel-waf-sdk](https://github.com/davidmedeel/medel-waf-sdk)** — Zero-dependency PHP 8.1+ micro-WAF, SQLite WAL rate limiter, SSRF/SQLi/XSS payload inspector, and strict HTTP security headers middleware.
+- **[medel-ai-guard](https://github.com/davidmedeel/medel-ai-guard)** — Zero-dependency offline Prompt Injection detector & PII/API-key redactor for LLM applications, AI agents, and SaaS platforms (TypeScript/ESM).
+- **[medel-webhook-guard](https://github.com/davidmedeel/medel-webhook-guard)** — Zero-dependency PHP 8.1+ webhook security & reliability SDK with HMAC-SHA256 replay protection, SQLite WAL idempotency deduplication, and exponential backoff retry queue.
+- **[medel-license-sdk](https://github.com/davidmedeel/medel-license-sdk)** — Zero-dependency PHP 8.1+ offline signed software license engine powered by native Ed25519 cryptography, domain binding, and expiry verification.
 
 ---
 
