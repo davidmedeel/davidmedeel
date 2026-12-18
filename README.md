@@ -10,9 +10,9 @@
 
 ## 🚀 Featured Projects
 
+- **[embroidery-render](https://github.com/davidmedeel/embroidery-render)** — Photorealistic embroidery renderer for Python: convert PES, DST, JEF and EXP machine embroidery files to realistic PNG previews with 3D thread shading. CPU only, no GPU.
 - **[medel-translator-sdk](https://github.com/davidmedeel/medel-translator-sdk)** — Offline, dependency-free translation engine for PHP. Deterministic text, HTML & attribute translation across 14 languages (182 combinations), CLI tool, and local SQLite cache. No API keys, no network, no telemetry.
 - **[medel-analytics-sdk](https://github.com/davidmedeel/medel-analytics-sdk)** — Zero-dependency, privacy-first headless web analytics SDK for PHP 8.1+ with SQLite WAL storage, daily roll-ups, AI search attribution (ChatGPT, Perplexity, Claude), and GA4-grade funnels.
-- **[medel-ai-guard](https://github.com/davidmedeel/medel-ai-guard)** — Zero-dependency offline Prompt Injection detector & PII/API-key redactor for LLM applications, AI agents, and SaaS platforms (TypeScript/ESM).
 
 ---
 
